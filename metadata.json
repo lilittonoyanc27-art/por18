@@ -1,0 +1,6 @@
+{
+  "name": "Իսպաներենի Անցյալ Ժամանակներ",
+  "description": "Իսպաներենի անցյալ ժամանակների ինտերակտիվ ուսուցողական պլատֆորմ հայախոսների համար՝ 6 թեստային խաղերով։",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
